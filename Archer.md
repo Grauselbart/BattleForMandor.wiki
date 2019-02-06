@@ -49,4 +49,4 @@
 |:----------|:------|
 |Strength   |**???.** ???. |
 |Agility    |**Ambush.** Until your first attack you are invisible and deal increased damage. |
-|Intelligence|**More is better.** . |
+|Intelligence|**Preparation.** You spawn three traps instead of one. |
