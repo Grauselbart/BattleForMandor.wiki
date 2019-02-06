@@ -1,0 +1,52 @@
+[*Unit Picture*]
+
+## Stats
+
+|Stat           |Points |
+|:--------------|:---------:|
+| Surivability  | &#x26AB; &#x26AB; &#x26AA; |
+| Damage        | &#x26AB; &#x26AB; &#x26AA; |
+| Speed         | &#x26AB; &#x26AB; &#x26AA; |
+| Attack Type   | Ranged |
+
+### Trait
+
+**Critical Strike.** Your attacks have a chance to consume mana and deal additional damage. Can only trigger while you have enough mana.
+
+## Specializations
+
+### Axe Thrower
+
+**Ensnare.** Throw a net at an enemy wich makes him immobile for a medium duration. Additionally, your attacks have reduced range but jump onto another target when they critically strike.
+
+#### Milestones
+
+| Attribute | Trait |
+|:----------|:------|
+|Strength   |**Berserk.** Your attack and movement speed increases the less hit points you have. |
+|Agility    |**Retreat.** When you throw your net you also jump backwards to your maximum attack range from the target.|
+|Intelligence|**Renewed Focus.** Critical strikes reduce the cooldown of *ensnare*.|
+
+### Sniper
+
+**Aimed Shot.** Periodically you use a charged projectile wich deals massive damage in a line. Your attacks have increased range. 
+
+#### Milestones
+
+| Attribute | Trait |
+|:----------|:------|
+|Strength   |**Quickshot.** Your *aimed shot* has reduced charge time. |
+|Agility    |**Volley.** Your *aimed shot* becomes a volley wich deals less damage in a large area. |
+|Intelligence|**Renewed Focus.** Critical strikes reduce the cooldown of *aimed shot*. |
+
+### Trapper
+
+**Place Traps.** When the trapper spawns in a warfront, he summons a trap at a random location in that warfront. When a enemy steps on that trap it deals damage to all nearby enemies and slows them.
+
+#### Milestones
+
+| Attribute | Trait |
+|:----------|:------|
+|Strength   |**???.** ???. |
+|Agility    |**Ambush.** Until your first attack you are invisible and deal increased damage. |
+|Intelligence|**More is better.** . |
