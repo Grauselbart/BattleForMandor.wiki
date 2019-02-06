@@ -4,9 +4,9 @@
 
 |Stat           |Points |
 |:--------------|:---------:|
-| Surivability  | &#x26AA; &#x26AA; &#x26AA; |
-| Damage        | &#x26AA; &#x26AB; &#x26AB; |
-| Speed         | &#x26AA; &#x26AA; &#x26AB; |
+| Surivability  | &#x26AB; &#x26AB; &#x26AB; |
+| Damage        | &#x26AB; &#x26AA; &#x26AA; |
+| Speed         | &#x26AB; &#x26AB; &#x26AA; |
 | Attack Type   | Melee |
 
 ### Trait
