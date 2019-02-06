@@ -36,10 +36,8 @@ Leonara focuses her power on one target that becomes her archenemy for some time
 |:--------:|:--------:|:--------:|:--------:|
 |1-4|Minor Perk 1.1|Minor Perk 1.2|Minor Perk 1.3|
 |**5**|**Stoke the wrath**|**Relentless wrath**|**Rightous strike**|
-| | | | |
 |6-9|Minor Perk 2.1|Minor Perk 2.2|Minor Perk 2.3|
 |**10**|**Clench teeth**|**Fio's wrath**|**Calm mind**|
-| | | | |
 |11-14|Minor Perk 3.1|Minor Perk 3.1|Minor Perk 3.1|
 |**15**|**Eye for an eye**|**Pure hatred**|**Gather up**|
 
