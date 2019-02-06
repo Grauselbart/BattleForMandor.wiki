@@ -1,5 +1,3 @@
-# Leonara
-
 [*PICTURE*]
 
 # 
