@@ -1,3 +1,7 @@
+# Gameplay
+
+[Handbook](https://github.com/Grauselbart/BattleForMandor/wiki/Players-Handbook)
+
 # Heroes
 
 [Leonara](https://github.com/Grauselbart/BattleForMandor/wiki/Leonara)
