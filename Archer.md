@@ -31,7 +31,7 @@
 
 ### Sniper
 
-http://classic.battle.net/war3/images/human/units/portraits/rifleman.gif
+![](http://classic.battle.net/war3/images/human/units/portraits/rifleman.gif)
 
 **Aimed Shot.** Periodically you use a charged projectile wich deals massive damage in a line. Your attacks have increased range. 
 
