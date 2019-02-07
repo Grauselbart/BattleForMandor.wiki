@@ -1,4 +1,4 @@
-[*Unit Picture*]
+![Catapult image](http://classic.battle.net/war3/images/orc/units/portraits/demolisher.gif)
 
 ## Stats
 
