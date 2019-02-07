@@ -15,9 +15,9 @@
 
 ## Specializations
 
-### Axe Thrower
+### Glaive Thrower
 
-**Ensnare.** Throw a net at an enemy wich makes him immobile for a medium duration. Additionally, your attacks have reduced range but jump onto another target when they critically strike.
+**Ensnare.** Throw a net at an enemy wich makes him immobile for a medium duration. Additionally, the attacks of the glaive thrower jump to another target when they critically hit.
 
 #### Milestones
 
