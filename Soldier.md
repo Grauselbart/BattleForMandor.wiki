@@ -35,7 +35,7 @@
 
 | Attribute | Trait |
 |:----------|:------|
-|Strength   |**Under the hoofs.** Charge also dazes each enemy hit wich reduces attack- and movement-speed |
+|Strength   |**Under the Hoofs.** Charge also dazes each enemy hit wich reduces attack- and movement-speed |
 |Agility    |**Gallop.** Attacks reduce the recharge of charge. In addition, your movement speed increases. |
 |Intelligence|**???.** ???. |
 
