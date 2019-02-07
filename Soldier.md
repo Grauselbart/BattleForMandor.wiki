@@ -1,4 +1,4 @@
-[*Unit Picture*]
+![Solder Image](https://i.redd.it/0rxch1uqfcw11.jpg)
 
 ## Stats
 
