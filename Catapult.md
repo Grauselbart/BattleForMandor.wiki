@@ -47,7 +47,7 @@
 
 ![](http://classic.battle.net/war3/images/human/units/portraits/mortarteam.gif)
 
-**Artillery.** The Mortar move but has a range over the whole warfront. It relies on allies to give sight to its enemys.
+**Artillery.** The Mortar cannot move but has a range over the whole warfront. It relies on allies to give sight to its enemys.
 
 #### Milestones
 
