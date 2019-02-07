@@ -30,7 +30,7 @@ Leonara focuses her power on one target that becomes her archenemy for some time
 
 # 
 
-## Talent tree
+## Talent Tree
 
 | Level | Strength | Agility | Intelligence |
 |:--------:|:--------:|:--------:|:--------:|
