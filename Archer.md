@@ -1,4 +1,4 @@
-[*Unit Picture*]
+![Archer image](http://classic.battle.net/war3/images/nightelf/units/portraits/archer.gif)
 
 ## Stats
 
