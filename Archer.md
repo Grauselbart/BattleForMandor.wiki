@@ -11,7 +11,7 @@
 
 ### Trait
 
-**Critical Strike.** Your attacks have a chance to consume mana and deal additional damage. Can only trigger while you have enough mana.
+**Critical Strike.** The archers attacks have a chance to consume mana and deal additional damage. This effect only trigger while he has enough mana.
 
 ## Specializations
 
@@ -19,14 +19,14 @@
 
 ![](http://classic.battle.net/war3/images/nightelf/units/portraits/huntress.gif)
 
-**Ensnare.** Throw a net at an enemy wich makes him immobile for a medium duration. Additionally, the attacks of the glaive thrower jump to another target when they critically hit.
+**Ensnare.** Throws a net at an enemy wich makes him immobile for a medium duration. Additionally, attacks of the hunter jump to another target when they critically hit.
 
 #### Milestones
 
 | Attribute | Trait |
 |:----------|:------|
-|Strength   |**Berserk.** Your attack and movement speed increases the less hit points you have. |
-|Agility    |**Retreat.** When you throw your net you also jump backwards to your maximum attack range from the target.|
+|Strength   |**Thrill of the Hunt.** The hunters attack and movement speed increases the less hit points he has. |
+|Agility    |**Retreat.** When the hunter throws his net he also jumps backwards to his maximum attack range away from the target. |
 |Intelligence|**Renewed Focus.** Critical strikes reduce the cooldown of *ensnare*.|
 
 ### Sniper
@@ -53,6 +53,6 @@
 
 | Attribute | Trait |
 |:----------|:------|
-|Strength   |**???.** ???. |
-|Agility    |**Ambush.** Until your first attack you are invisible and deal increased damage. |
-|Intelligence|**Preparation.** You spawn three traps instead of one. |
+|Strength   |**Stun Trap.** Enemys hit by a trap are incapacitated and very slow for a medium duration. |
+|Agility    |**Ambush.** Until the trappers first attack he is invisible and deals increased damage. |
+|Intelligence|**Preparation.** The trapper spawns three traps instead of one. |
