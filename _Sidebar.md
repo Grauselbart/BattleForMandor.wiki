@@ -6,7 +6,7 @@
 
 [Leonara](https://github.com/Grauselbart/BattleForMandor/wiki/Leonara)
 
-# Units
+# Troops
 
 [Soldier](https://github.com/Grauselbart/BattleForMandor/wiki/Soldier)
 
