@@ -4,29 +4,29 @@
 
 ## Abilities
 
-### Passive - Pact of wrath
+### Passive - Pact of Wrath
 
-Whenever an nearby ally or Leonara takes damage, Leonara has a chance to gain one stack of *Pact of wrath*, giving her bonus attackspeed and damage for a short duration.
+Whenever an nearby ally or Leonara takes damage, Leonara has a chance to gain one stack of *Pact of Wrath*, giving her bonus attackspeed and damage for a short duration.
 
 This ability can be stacked infinitly, but each stack has its separate duration.
 
 - The triggering chance is lower on allies.
 
-### Q - Wrathful smite
+### Q - Wrathful Smite
 
-Leonara enchants her weapon with holy might, dealing additional damage on her next attack and gains one stack of *Pact of wrath*.
+Leonara enchants her weapon with holy might, dealing additional damage on her next attack and gains one stack of *Pact of Wrath*.
 
-### W - Fio's distraction
+### W - Fio's Distraction
 
 Leonaras orders Fio to distract her enemy, causing target units attacks to miss sometimes for a few seconds. During that time the armor of that target is reduced.
 
-### E - Vengeful shield
+### E - Vengeful Shield
 
 Leonara gains a shield that absorbs damage for a few seconds. When the time expires and the shield is still active, Leonara will heal herself for the remaining amount of the shield.
 
-### R - Pact of enmity
+### R - Pact of Enmity
 
-Leonara focuses her power on one target that becomes her archenemy for some time. During this time, each attack generates one stack of *Pact of wrath*. In addition, Leonara recieves less damage from other units than her archenemy.
+Leonara focuses her power on one target that becomes her archenemy for some time. During this time, each attack generates one stack of *Pact of Wrath*. In addition, Leonara recieves less damage from other units than her archenemy.
 
 # 
 
@@ -35,49 +35,49 @@ Leonara focuses her power on one target that becomes her archenemy for some time
 | Level | Strength | Agility | Intelligence |
 |:--------:|:--------:|:--------:|:--------:|
 |1-4|Minor Perk 1.1|Minor Perk 1.2|Minor Perk 1.3|
-|**5**|**Stoke the wrath**|**Relentless wrath**|**Rightous strike**|
+|**5**|**Stoke the Wrath**|**Relentless Wrath**|**Rightous Strike**|
 |6-9|Minor Perk 2.1|Minor Perk 2.2|Minor Perk 2.3|
-|**10**|**Clench teeth**|**Fio's wrath**|**Calm mind**|
+|**10**|**Clench Teeth**|**Fio's Wrath**|**Calm Mind**|
 |11-14|Minor Perk 3.1|Minor Perk 3.1|Minor Perk 3.1|
-|**15**|**Eye for an eye**|**Pure hatred**|**Gather up**|
+|**15**|**Eye for an Eye**|**Pure Hatred**|**Gather Up**|
 
 ## Description
 
-### Stoke the wrath
+### Stoke the Wrath
 
-Incoming direct damage reduced the cooldown of *Wrathful smite*.
+Incoming direct damage reduced the cooldown of *Wrathful Smite*.
 
-### Relentless wrath
+### Relentless Wrath
 
-Increases the duration of *Pact of wrath*.
+Increases the duration of *Pact of Wrath*.
 
-### Rightous strike
+### Rightous Strike
 
-Dealing damage with *Wrathful smite* heals Leonara and nearby allies.
+Dealing damage with *Wrathful Smite* heals Leonara and nearby allies.
 
-### Clench teeth
+### Clench Teeth
 
-*Pact of wrath* additionally increases your regeneration.
+*Pact of Wrath* additionally increases your regeneration.
 
-### Fio's wrath
+### Fio's Wrath
 
-*Fio's distraction* deals damage to the target.
+*Fio's Distraction* deals damage to the target.
 
-### Calm mind
+### Calm Mind
 
-Whenever a stack of *Pact of wrath* expires, all cooldowns are reduced.
+Whenever a stack of *Pact of Wrath* expires, all cooldowns are reduced.
 
-### Eye for an eye
+### Eye for an Eye
 
-All the damage being negated through pact of enmity is redirected to the archenemey.
+All the damage being negated through *Pact of Enmity* is redirected to the archenemey.
 
-### Pure hatred
+### Pure Hatred
 
-Upon activation *Pact of enmity* gains Leonara stacks of *Pact of wrath*
+Upon activation *Pact of Enmity* gains Leonara stacks of *Pact of Wrath*
 
-### Gather up
+### Gather Up
 
-If *Vengeful shield* is completely consumed before the duration expires, Leonara heals herself for the maximum amount of the shield and allies around her for half of that value.
+If *Vengeful Shield* is completely consumed before the duration expires, Leonara heals herself for the maximum amount of the shield and allies around her for half of that value.
 
 # 
 
