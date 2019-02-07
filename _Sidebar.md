@@ -11,3 +11,5 @@
 [Soldier](https://github.com/Grauselbart/BattleForMandor/wiki/Soldier)
 
 [Archer](https://github.com/Grauselbart/BattleForMandor/wiki/Archer)
+
+[Catapult](https://github.com/Grauselbart/BattleForMandor/wiki/Catapult)
