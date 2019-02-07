@@ -31,6 +31,8 @@
 
 ### Sniper
 
+http://classic.battle.net/war3/images/human/units/portraits/rifleman.gif
+
 **Aimed Shot.** Periodically you use a charged projectile wich deals massive damage in a line. Your attacks have increased range. 
 
 #### Milestones
@@ -42,6 +44,8 @@
 |Intelligence|**Renewed Focus.** Critical strikes reduce the cooldown of *aimed shot*. |
 
 ### Trapper
+
+![](http://classic.battle.net/war3/images/orc/units/portraits/headhunter.gif)
 
 **Place Traps.** When the trapper spawns in a warfront, he summons a trap at a random location in that warfront. When a enemy steps on that trap it deals damage to all nearby enemies and slows them.
 
