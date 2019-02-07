@@ -47,6 +47,6 @@
 
 | Attribute | Trait |
 |:----------|:------|
-|Strength   |**Fortification.** The trebuchet gains a defensive mechanism (spikes, flamethrower?). |
+|Strength   |**Fortification.** The trebuchet gains a defensive mechanism (spikes, flamethrower?) and its attacks have a chance to stun. |
 |Agility    |**Shrapnel.** Instead of a large boulder, many small boulders are thrown with each attack. |
 |Intelligence|**Burning oil.** Attacks leave burning ground wich deals damage to enemys. |
