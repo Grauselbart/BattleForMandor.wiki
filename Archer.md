@@ -15,7 +15,9 @@
 
 ## Specializations
 
-### Glaive Thrower
+### Hunter
+
+![](http://classic.battle.net/war3/images/nightelf/units/portraits/huntress.gif)
 
 **Ensnare.** Throw a net at an enemy wich makes him immobile for a medium duration. Additionally, the attacks of the glaive thrower jump to another target when they critically hit.
 
