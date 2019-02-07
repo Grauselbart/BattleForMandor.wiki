@@ -1,3 +1,5 @@
+##Gameplay
+
 ### Overview
 
 Overwhelm the enemy heroes and defenses with *troops* and kill the enemy king to win the game.
