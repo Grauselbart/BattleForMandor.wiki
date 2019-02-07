@@ -17,6 +17,8 @@
 
 ### Siege Engine
 
+![](http://classic.battle.net/war3/images/human/units/portraits/siegeengine.gif)
+
 **Advanced Engine.** The siege engine has a smaller attack range but increased movement and attack speed.
 
 #### Milestones
@@ -29,6 +31,8 @@
 
 ### Ballista
 
+![](http://classic.battle.net/war3/images/nightelf/units/portraits/ballista.gif)
+
 **Puncture.** The ballista fires fast bolts wich deal damage to all enemys in its path.
 
 #### Milestones
@@ -39,14 +43,16 @@
 |Agility    |**Multishot.** The ballista fires two additional bolts with each attack with a light spread. |
 |Intelligence|**Stormbolts.** Attacks leave a lightning trail wich deal damage to enemys and increases attack speed of allies. |
 
-### Trebuchet
+### Mortar
 
-**Artillery.** The trebuchet cannot move but has a range over the whole warfront. It relies on allies to give sight to its enemys.
+![](http://classic.battle.net/war3/images/human/units/portraits/mortarteam.gif)
+
+**Artillery.** The Mortar move but has a range over the whole warfront. It relies on allies to give sight to its enemys.
 
 #### Milestones
 
 | Attribute | Trait |
 |:----------|:------|
-|Strength   |**Fortification.** The trebuchet gains a defensive mechanism (spikes, flamethrower?) and its attacks have a chance to stun. |
+|Strength   |**Fortification.** The Mortar gains a defensive mechanism (spikes, flamethrower?) and its attacks have a chance to stun. |
 |Agility    |**Shrapnel.** Instead of a large boulder, many small boulders are thrown with each attack. |
 |Intelligence|**Burning oil.** Attacks leave burning ground wich deals damage to enemys. |
