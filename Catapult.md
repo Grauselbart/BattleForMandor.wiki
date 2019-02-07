@@ -11,7 +11,7 @@
 
 ### Trait
 
-**Siege.** The catapults needs mana for its attacks, but they deal increased damage against gates and deal splash damage.
+**Siege.** The catapult needs mana for its attacks, but they deal increased damage against gates and deal splash damage.
 
 ## Specializations
 
