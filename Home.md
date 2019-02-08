@@ -1,1 +1,1 @@
-Welcome to the Wiki of Battle for Mandor. The following pages contain player information about heroes, troops, items and much more. Use the sidebar to sidebar to navigate.
+Welcome to the Wiki of Battle for Mandor. The following pages contain player information about heroes, troops, items and much more. Use the sidebar to navigate.
