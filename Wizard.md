@@ -1,5 +1,3 @@
-![](http://classic.battle.net/war3/images/human/units/portraits/footman.gif)
-
 ## Stats
 
 |Stat           |Points |
@@ -26,32 +24,28 @@
 |:----------|:------|
 |Strength   |**Spell resistance.** The spellbreaker takes less magical damage. |
 |Agility    |**Feedback.** Attacks burn mana from targets. |
-|Intelligence|**Coordinated Assault.** Motivate lasts only for one attack but that attack is much stronger. Motivate has also a shorter cooldown.|
+|Intelligence|**Energy conversion.** When a debuff is dispelled from an ally, he is healed, when a buff is dispelled from an enemy, he takes damage.|
 
-### Knight
+### Warcaster
 
-![](http://classic.battle.net/war3/images/human/units/portraits/knight.gif)
-
-**Charge.** The knight trys to overrun enemies in a straight line, deals damage to each enemy hit and knocks them back.
+**Burning Vortex.** Summons a fire vortex wich shoots spiraling flames, dealing high damage to enemies.
 
 #### Milestones
 
 | Attribute | Trait |
 |:----------|:------|
-|Strength   |**Under the Hoofs.** Charge also dazes each enemy hit wich reduces attack- and movement-speed |
-|Agility    |**Gallop.** Attacks reduce the recharge of charge. In addition, the knights movement speed increases. |
-|Intelligence|**???.** ???. |
+|Strength   |**Consuming Flames.** Enemies who get hit by the well deal reduced attack damage for a short duration. |
+|Agility    |**Fireball.** The warcasters attack rate and missile speed is reduced but his attacks now deal more damage and explode on impact. |
+|Intelligence|**Inferno.** The burning vortex is smaller and deals less damage but the cooldown is greatly reduced. |
 
-### Paladin
+### Illusionist
 
-![](http://classic.battle.net/war3/images/human/units/portraits/paladin.gif)
-
-**Holy Light.** Heals a nearby wounded ally.
+**Mirror Images.** When the illusionist enters a warzone, he summons three illusions of either soldiers or archers in that same warzone. The illusions have the same hit points but deal no damage and have no abilities.
 
 #### Milestones
 
 | Attribute | Trait |
 |:----------|:------|
-|Strength   |**Shield of Faith.** Holy Light grants increased armor for a short time. |
-|Agility    |**Zealot.** ??? |
-|Intelligence|**Consecration.** Holy Light creates consecrated ground in a small area around the target wich deals damage to enemys inside. |
+|Strength   |**Shattering Mirror.** When a illusion dies it deals damage to all nearby enemies. |
+|Agility    |**Manifest.** Illusions deal a small amount of damage with their attacks. |
+|Intelligence|**Brilliance Aura.** The illusionist grants nearby allies increased mana regeneration. |
