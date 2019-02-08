@@ -40,7 +40,7 @@
 
 ### Illusionist
 
-**Mirror Images.** When the illusionist enters a warzone, he summons three illusions of either soldiers or archers in that same warzone. The illusions have the same hit points but deal no damage and have no abilities.
+**Mirror Images.** When the illusionist enters a warzone, he summons three illusions of random allies that have spawned with him in that warzone. The illusions have the same hit points but deal no damage and have no abilities.
 
 #### Milestones
 
