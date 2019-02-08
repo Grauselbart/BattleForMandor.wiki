@@ -10,6 +10,7 @@
 ### Trait
 
 **Accelerate.** Increases attack speed of an allied unit.
+
 **Slow.** Reduces attack- and movement speed of an enemy hero.
 
 ## Specializations
