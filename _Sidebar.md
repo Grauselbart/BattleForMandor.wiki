@@ -1,6 +1,6 @@
 # Gameplay
 
-[Overview](https://github.com/Grauselbart/BattleForMandor/wiki/Gameplay)
+[Game Phases](https://github.com/Grauselbart/BattleForMandor/wiki/Game-Phases)
 
 # Heroes
 
