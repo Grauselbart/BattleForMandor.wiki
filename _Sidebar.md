@@ -8,8 +8,10 @@
 
 # Troops
 
-[Soldier](https://github.com/Grauselbart/BattleForMandor/wiki/Soldier)
+[Soldier](https://github.com/Grauselbart/BattleForMandor/wiki/Soldier) *(Tank)*
 
-[Archer](https://github.com/Grauselbart/BattleForMandor/wiki/Archer)
+[Archer](https://github.com/Grauselbart/BattleForMandor/wiki/Archer) *(Damage)*
 
-[Catapult](https://github.com/Grauselbart/BattleForMandor/wiki/Catapult)
+[Wizard](https://github.com/Grauselbart/BattleForMandor/wiki/Wizard) *(Utility)*
+
+[Catapult](https://github.com/Grauselbart/BattleForMandor/wiki/Catapult) *(Siege)*
