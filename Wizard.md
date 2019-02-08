@@ -3,7 +3,7 @@
 |Stat           |Points |
 |:--------------|:---------:|
 | Surivability  | &#x26AB; &#x26AA; &#x26AA; |
-| Damage        | &#x26AB; &#x26AB; &#x26AA; |
+| Damage        | &#x26AB; &#x26AA; &#x26AA; |
 | Speed         | &#x26AB; &#x26AB; &#x26AA; |
 | Attack Type   | Ranged |
 
