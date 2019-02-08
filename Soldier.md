@@ -11,37 +11,41 @@
 
 ### Trait
 
-**Shield block.** Whenever you take damage you have a chance to mitigate the damage and lose some mana. Can only trigger while you have enough mana.
+**Shield block.** Whenever the soldier takes damage he has a chance to mitigate the damage and lose some mana. Can only trigger while the soldier has enough mana.
 
 ## Specializations
 
 ### Lieutenant
 
-**Motivate.** Increases attack damage of all nearby non-mechanical allies.
+**Motivate.** Increases attack damage of all nearby non-mechanical allies for a medium duration.
 
 #### Milestones
 
 | Attribute | Trait |
 |:----------|:------|
 |Strength   |**Hold the Line.** Motivate also increases the armor of affected units. |
-|Agility    |**Inner Fire.** Motivate has an increased effect on the lieutenant and attacks reduce its cooldown.|
+|Agility    |**Inner Fire.** Motivate has an increased effect on the lieutenant. |
 |Intelligence|**Coordinated Assault.** Motivate lasts only for one attack but that attack is much stronger. Motivate has also a shorter cooldown.|
 
 ### Knight
 
-**Charge.** Try to overrun enemies in a straight line. Deal damage to each enemy hit and knock them back.
+![](http://classic.battle.net/war3/images/human/units/portraits/knight.gif)
+
+**Charge.** The knight trys to overrun enemies in a straight line, deals damage to each enemy hit and knocks them back.
 
 #### Milestones
 
 | Attribute | Trait |
 |:----------|:------|
 |Strength   |**Under the Hoofs.** Charge also dazes each enemy hit wich reduces attack- and movement-speed |
-|Agility    |**Gallop.** Attacks reduce the recharge of charge. In addition, your movement speed increases. |
+|Agility    |**Gallop.** Attacks reduce the recharge of charge. In addition, the knights movement speed increases. |
 |Intelligence|**???.** ???. |
 
 ### Paladin
 
-**Holy Light.** Heal a nearby wounded ally.
+![](http://classic.battle.net/war3/images/human/units/portraits/paladin.gif)
+
+**Holy Light.** Heals a nearby wounded ally.
 
 #### Milestones
 
