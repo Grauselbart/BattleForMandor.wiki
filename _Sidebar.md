@@ -2,6 +2,8 @@
 
 [Game Phases](https://github.com/Grauselbart/BattleForMandor/wiki/Game-Phases)
 
+[Minor Perks](https://github.com/Grauselbart/BattleForMandor/wiki/Table-of-Minor-Perks)
+
 # Heroes
 
 [Leonara](https://github.com/Grauselbart/BattleForMandor/wiki/Leonara)
