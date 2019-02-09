@@ -35,7 +35,7 @@ Allies all over the Map can't get below 1 hit point for a short duration.
 |**5**|**Guiding Light**|**Fury of Light**|**Inner Focus**|
 |6-9|||5 mana steal per attack|
 |**10**|**Shattered Life**|**Transfer Life**|**Might of the Light**|
-|11-14|Minor Perk 3.1|Minor Perk 3.1|Minor Perk 3.1|
+|11-14||||
 |**15**|**Beacon of Despair**|**Guiding Barrage**|**Shared Blessing**|
 
 ## Description
