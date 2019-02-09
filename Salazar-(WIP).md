@@ -29,16 +29,16 @@ Allies all over the Map can't get below 1 hit point for a short duration.
 
 # 
 
-## Talent tree
+## Talent Tree
 
 | Level | Strength | Agility | Intelligence |
 |:--------:|:--------:|:--------:|:--------:|
 |1-4|Minor Perk 1.1|Minor Perk 1.2|Minor Perk 1.3|
 |**5**|**Guiding Light**|**Fury of Light**|**Inner Focus**|
 |6-9|Minor Perk 2.1|Minor Perk 2.2|Minor Perk 2.3|
-|**10**|**Milestone 2.1**|**Milestone 2.2**|**Milestone 2.3**|
+|**10**|**Shattered Life**|**Transfer Life**|**Might of the Light**|
 |11-14|Minor Perk 3.1|Minor Perk 3.1|Minor Perk 3.1|
-|**15**|**Milestone 3.1**|**Milestone 3.2**|**Milestone 3.3**|
+|**15**|**Beacon of Despair**|**Guiding Barrage**|**Shared Blessing**|
 
 ## Description
 
@@ -54,7 +54,29 @@ Allies within the area of *Holy Flame* gain a burst of attack- and movementspeed
 
 Whenever Salazar or an ally deals damage while being buffed by *Inner Fire*, there is a chance that Salazar restores some mana and his cooldowns are reduced.
 
-[...]
+### Shattered Life
+
+Taking damage has a chance to scatter some life essence out of Salazar that can be picked up by Salazar or allies. When it's picked up, the unit picking it up is healed.
+
+### Transfer Life
+
+Dealing damage with basic attacks have a chance to drain life of the target and give it to an ally in range with the least hit points.
+
+### Might of the Light
+
+Increases the effect of *Beacon of Light*.
+
+### Beacon of Despair
+
+While being under the effect of *Beacon of Hope*, *Beacon of Life* won't heal allies. Instead you deal damage to each enemy hero on the map based on the damage dealt splitted up evenly among them. When *Beacon of Hope* ends, each ally is healed by the total damage dealt by *Beacon of Despair*, splitted up evenly among them.
+
+### Guiding Barrage
+
+*Guiding Bolt* will now summon additional projectiles hitting enemies near the actual target, dealing the same damage and applying the debuff. Additionally the duration of the debuff is increased.
+
+### Shared Blessing
+
+While an ally has the buff of *Inner Fire*, his damage triggers *Beacon of Light*.
 
 # 
 
