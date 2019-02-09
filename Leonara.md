@@ -16,6 +16,8 @@ This ability can be stacked infinitly, but each stack has its separate duration.
 
 Leonara enchants her weapon with holy might, dealing additional damage on her next attack and gains one stack of *Pact of Wrath*.
 
+- Counts as critical hit
+
 ### W - Fio's Distraction
 
 Leonaras orders Fio to distract her enemy, causing target units attacks to miss sometimes for a few seconds. During that time the armor of that target is reduced.
@@ -34,11 +36,11 @@ Leonara focuses her power on one target that becomes her archenemy for some time
 
 | Level | Strength | Agility | Intelligence |
 |:--------:|:--------:|:--------:|:--------:|
-|1-4|Minor Perk 1.1|Minor Perk 1.2|Minor Perk 1.3|
+|1-4|20% Chance to Bash for 0,5s|+20% movement speed|5 mana steal per attack|
 |**5**|**Stoke the Wrath**|**Relentless Wrath**|**Rightous Strike**|
-|6-9|Minor Perk 2.1|Minor Perk 2.2|Minor Perk 2.3|
+|6-9|10% mana restoration of damage taken|Casting increases attack speed by 30% for 2s|+15% life steal|
 |**10**|**Clench Teeth**|**Fio's Wrath**|**Calm Mind**|
-|11-14|Minor Perk 3.1|Minor Perk 3.1|Minor Perk 3.1|
+|11-14|+20% damage, +10% damage taken|+30% critical damage|+20% increased healing|
 |**15**|**Eye for an Eye**|**Pure Hatred**|**Gather Up**|
 
 ## Description
@@ -61,7 +63,7 @@ Dealing damage with *Wrathful Smite* heals Leonara and nearby allies.
 
 ### Fio's Wrath
 
-*Fio's Distraction* deals damage to the target.
+*Fio's Distraction* frequently deals damage to the target and generates a stack of *Pact of Wrath*
 
 ### Calm Mind
 
@@ -73,7 +75,7 @@ All the damage being negated through *Pact of Enmity* is redirected to the arche
 
 ### Pure Hatred
 
-Upon activation *Pact of Enmity* gains Leonara stacks of *Pact of Wrath*
+Upon activation *Pact of Enmity* gains Leonara stacks of *Pact of Wrath*.
 
 ### Gather Up
 
