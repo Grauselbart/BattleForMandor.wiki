@@ -1,5 +1,3 @@
-# Salazar
-
 [*PICTURE*]
 
 # 
@@ -33,9 +31,9 @@ Allies all over the Map can't get below 1 hit point for a short duration.
 
 | Level | Strength | Agility | Intelligence |
 |:--------:|:--------:|:--------:|:--------:|
-|1-4|Minor Perk 1.1|Minor Perk 1.2|Minor Perk 1.3|
+|1-4|Casting increases regeneration by 100% for 1s|Casting increases attack speed by 30% for 2s|+20% increased healing|
 |**5**|**Guiding Light**|**Fury of Light**|**Inner Focus**|
-|6-9|Minor Perk 2.1|Minor Perk 2.2|Minor Perk 2.3|
+|6-9|||5 mana steal per attack|
 |**10**|**Shattered Life**|**Transfer Life**|**Might of the Light**|
 |11-14|Minor Perk 3.1|Minor Perk 3.1|Minor Perk 3.1|
 |**15**|**Beacon of Despair**|**Guiding Barrage**|**Shared Blessing**|
