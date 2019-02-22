@@ -6,7 +6,7 @@
 
 ### Passive - Photosynthesis
 
-During the war phase, while you do nothing (no moving, attacking or spell casting) for at least 6 seconds, you gain increased health regeneration. If you already have maximum health, you gain temporary hit points instead.
+During the war phase, while you do nothing (no moving, attacking or spell casting) for at least 6 seconds, you gain increased health regeneration. If you already have maximum health, you gain temporary hit points instead (up to 20% of your maximum hit points).
 
 - Taking damage doesn't interrupt the photosynthesis but dealing damage does.
 
