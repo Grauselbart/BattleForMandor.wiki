@@ -12,7 +12,7 @@
 
 [Salazar](https://github.com/Grauselbart/BattleForMandor/wiki/Salazar)
 
-[Springsprout](https://github.com/Grauselbart/BattleForMandor/wiki/Springsprout,-Shepherd-of-the-Grove)
+[Springsprout, Shepherd of the Grove](https://github.com/Grauselbart/BattleForMandor/wiki/Springsprout,-Shepherd-of-the-Grove)
 
 # Troops
 
