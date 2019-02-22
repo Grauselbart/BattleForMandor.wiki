@@ -32,6 +32,7 @@ You root yourself into the ground. For the next few seconds you gain sight over 
 
 - The camera zooms out while you use this ability.
 - All other abilities are disabled while you are rooted.
+- The Wild Saplings from this ability are the same as from your Wild Saplings [Q] ability.
 
 # 
 
