@@ -24,9 +24,14 @@ Summons entangling roots along a straight path entangling all enemies hit. While
 
 Throws multiple berries into the target area. When picked up by you or an ally, each berry heals for a small amount.
 
+- When you use this ability, older goodberries disappear.
+
 ### R - Wrath of the Woods
 
 You root yourself into the ground. For the next few seconds you gain sight over the whole map and can summon Wild Saplings by right clicking on any point on the map. Maximum of one sapling per second.
+
+- The camera zooms out while you use this ability.
+- All other abilities are disabled while you are rooted.
 
 # 
 
