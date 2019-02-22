@@ -6,9 +6,13 @@
 
 # Heroes
 
+[Bodrok Blunderbuss](https://github.com/Grauselbart/BattleForMandor/wiki/Bodrok-Blunderbuss)
+
 [Leonara](https://github.com/Grauselbart/BattleForMandor/wiki/Leonara)
 
 [Salazar](https://github.com/Grauselbart/BattleForMandor/wiki/Salazar)
+
+[Springsprout](https://github.com/Grauselbart/BattleForMandor/wiki/Springsprout,-Shepherd-of-the-Grove)
 
 # Troops
 
